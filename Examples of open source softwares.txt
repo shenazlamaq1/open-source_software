@@ -1,0 +1,5 @@
+Examples of open source software include 3 categories;
+-Operating Systems(LINUX)
+-Web browsers(Firefox)
+-Web servers(like Apache HTTP server)
+-Programming( like Python)
